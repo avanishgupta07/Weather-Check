@@ -32,3 +32,8 @@ Clone the repository to your local machine.
 </br>
 Clone this repository to your local machine using this link:   https://github.com/avanishgupta07/Weather-Check.git
 Open index.html in your web browser.
+## Project Improvements
+
+- Improved setup instructions for new contributors.
+- Documented the project's features and usage.
+- Made the README easier to understand.
